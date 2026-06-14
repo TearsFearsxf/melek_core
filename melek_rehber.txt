@@ -1,0 +1,70 @@
+
+[melek_eyes]
+HATA: ImportError
+ÇÖZÜM: pip install Pillow pytesseract && tesseract PATH değişkenini kontrol et.
+BYPASS: OCR devre dışı bırak, ekran görüntüsü yolu doğrudan kullanıcıya sor.
+
+[melek_voice]
+HATA: OSError
+ÇÖZÜM: Ses sürücüsünü yeniden başlat. pyaudio'yu yeniden yükle.
+BYPASS: Sesli çıktı yerine metin log kaydı kullan.
+
+[melek_docs]
+HATA: FileNotFoundError
+ÇÖZÜM: Dosya yolunu kontrol et, izinleri doğrula.
+BYPASS: Alternatif geçici dizin kullan.
+
+[melek_fetch]
+HATA: ConnectionError
+ÇÖZÜM: İnternet bağlantısını kontrol et. proxy ayarlarını doğrula.
+BYPASS: Önbellekteki son yanıtı döndür.
+
+[melek_media]
+HATA: ValueError
+ÇÖZÜM: ffmpeg kurulu mu kontrol et. Dosya formatını doğrula.
+BYPASS: Ham dosya yolunu döndür, işlemi atla.
+
+[melek_memory]
+HATA: RuntimeError
+ÇÖZÜM: Vektör veri tabanını sıfırla. Bağlantıyı yeniden kur.
+BYPASS: Belleksiz modda devam et, geçici sözlük kullan.
+
+[melek_routine]
+HATA: SchedulerError
+ÇÖZÜM: APScheduler sürümünü kontrol et. Görev çakışmalarını temizle.
+BYPASS: asyncio.sleep ile manuel zamanlama kullan.
+
+[melek_shell]
+HATA: PermissionError
+ÇÖZÜM: Komutu yönetici hakları ile çalıştır.
+BYPASS: Komutu log'a yaz ve kullanıcıdan manuel onay iste.
+
+[melek_sys]
+HATA: OSError
+ÇÖZÜM: psutil yüklü mü kontrol et.
+BYPASS: platform modülü ile temel sistem bilgisi döndür.
+
+[melek_translate]
+HATA: HTTPError
+ÇÖZÜM: API anahtarını kontrol et. Kota dolmuş olabilir.
+BYPASS: Google Translate ücretsiz endpoint kullan.
+
+[melek_notes]
+HATA: IOError
+ÇÖZÜM: Notlar dizin iznini kontrol et.
+BYPASS: Bellek içi geçici not listesine kaydet.
+
+[trmath]
+HATA: ZeroDivisionError
+ÇÖZÜM: Sıfıra bölme hatası. Payda 0 olamaz. Girdi doğrulaması ekle.
+BYPASS: Payda 0 ise sonucu 'tanımsız' (float('inf')) olarak döndür. Bölme yerine çarpma ile yeniden yaz.
+
+[trmath]
+HATA: OverflowError
+ÇÖZÜM: Çok büyük sayı aralığı. decimal modülünü kullan.
+BYPASS: Girdiyi truncate et veya bilimsel notasyonla döndür.
+
+[GENEL]
+HATA: ModuleNotFoundError
+ÇÖZÜM: pip install <modül_adı> ile eksik paketi yükle.
+BYPASS: Mock nesnesi ile devam et.

@@ -1,0 +1,14 @@
+---
+title: "guvenli-bypass-melek-eyes"
+date: "2026-06-14T15:06:16"
+id: "MELEK-20260614150616-D65E7877"
+tags: [genel]
+priority: "HIGH"
+---
+
+[GÜVENLI BYPASS: melek_eyes.capture atlandı]
+
+## ⚠️ Aciliyet Tetikleyicileri
+
+Öncelik: **HIGH** — Tetikleyen ifadeler: `GÜVENLI, BYPASS`
+
